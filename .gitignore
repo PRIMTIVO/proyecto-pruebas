@@ -1,0 +1,8 @@
+# Excluir archivos de log
+*.log
+
+# Excluir archivos temporales
+*.tmp
+
+# Excluir carpeta node_modules
+node_modules/
